@@ -1,0 +1,27 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "rotation": {
+      "loop": true,
+      "animation_length": 1.5417,
+      "bones": {
+        "out_inner": {
+          "relative_to": {
+            "rotation": "entity"
+          },
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "1.5": {
+              "vector": [-360, -720, 366]
+            }
+          },
+          "position": {
+            "vector": [0, -7, -1]
+          }
+        }
+      }
+    }
+  }
+}
